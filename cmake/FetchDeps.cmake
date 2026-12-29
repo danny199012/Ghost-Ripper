@@ -39,8 +39,14 @@ if(WIN32 AND GHOST_BUILD_HOOK)
     FetchContent_Declare(
         minhook
         GIT_REPOSITORY https://github.com/TsudaKageyu/minhook.git
-        GIT_TAG        v1.3.3
+        GIT_TAG        v1.3.4
         GIT_SHALLOW    TRUE
     )
-    FetchContent_MakeAvailable(minhook)
+    FetchContent_Declare(
+        vulkan_headers
+        GIT_REPOSITORY https://github.com/KhronosGroup/Vulkan-Headers.git
+        GIT_TAG        v1.3.296
+        GIT_SHALLOW    TRUE
+    )
+    FetchContent_MakeAvailable(minhook vulkan_headers)
 endif()

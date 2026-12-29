@@ -37,6 +37,9 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 include(FetchContent)
+if(WIN32 AND GHOST_BUILD_HOOK)
+    enable_language(C)
+endif()
 include(cmake/FetchDeps.cmake)
 
 add_subdirectory(src/common)

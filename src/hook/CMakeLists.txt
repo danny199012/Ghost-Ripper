@@ -16,6 +16,7 @@ target_include_directories(ghost_hook PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(ghost_hook PRIVATE
     ghost-common
     minhook
+    Vulkan::Headers
     d3d11
     d3d9
     dxgi
